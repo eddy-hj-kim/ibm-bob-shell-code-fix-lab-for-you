@@ -38,7 +38,7 @@ Clone the repository and install dependencies using `uv`:
 
 ```bash
 curl -LsSf https://astral.sh/uv/install.sh | sh
-cd ibm-bob-shell-code-fix-lab
+cd ibm-bob-shell-code-fix-lab-for-you
 uv sync
 ```
 
@@ -105,6 +105,7 @@ To use this MCP server in Bob IDE, add the following configuration to your `.bob
 ```
 
 **Configuration Details:**
+
 - **command**: Uses `uv` to run the server in the project's virtual environment
 - **args**: Executes `server.py` using Python
 - **cwd**: Sets the working directory to the `mcp_server` folder
