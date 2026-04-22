@@ -84,3 +84,30 @@ bob --yolo -p "
 ```
 
 All tests should pass. ✅
+
+---
+
+## Step 4 — Configure MCP Server in Bob IDE
+
+To use this MCP server in Bob IDE, add the following configuration to your `.bob/mcp.json` file:
+
+```json
+{
+    "mcpServers": {
+        "data-pipeline-mcp-server": {
+            "command": "uv",
+            "args": ["run", "python", "server.py"],
+            "cwd": "${workspaceFolder}/mcp_server",
+            "disabled": false
+        }
+    }
+}
+```
+
+**Configuration Details:**
+- **command**: Uses `uv` to run the server in the project's virtual environment
+- **args**: Executes `server.py` using Python
+- **cwd**: Sets the working directory to the `mcp_server` folder
+- **disabled**: Set to `false` to enable the server
+
+After adding this configuration, restart Bob IDE to load the MCP server. The 5 data pipeline tools will be available for use in your Bob sessions.
